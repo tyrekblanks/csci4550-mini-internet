@@ -1,0 +1,70 @@
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:10.313 | event=send | msg_id=1 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:10.313 | event=receive | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:10.313 | event=success | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.905
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:10.818 | event=send | msg_id=2 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:10.820 | event=receive | msg_id=2 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:10.820 | event=success | msg_id=2 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=2.243
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:11.320 | event=send | msg_id=3 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:11.322 | event=receive | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:11.322 | event=success | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.517
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:11.825 | event=send | msg_id=4 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:11.826 | event=receive | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:11.826 | event=success | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.170
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:12.330 | event=send | msg_id=5 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:12.331 | event=receive | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:12.331 | event=success | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.909
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:12.835 | event=send | msg_id=6 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:12.837 | event=receive | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:12.837 | event=success | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=2.292
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:13.336 | event=send | msg_id=7 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:13.338 | event=receive | msg_id=7 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:13.338 | event=success | msg_id=7 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=2.021
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:13.841 | event=send | msg_id=8 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:13.842 | event=receive | msg_id=8 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:13.842 | event=success | msg_id=8 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.051
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:14.342 | event=send | msg_id=9 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:14.343 | event=receive | msg_id=9 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:14.343 | event=success | msg_id=9 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.168
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:14.847 | event=send | msg_id=10 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:14.847 | event=receive | msg_id=10 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:14.847 | event=success | msg_id=10 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.680
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:15.352 | event=send | msg_id=11 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:15.352 | event=receive | msg_id=11 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:15.352 | event=success | msg_id=11 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.632
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:15.855 | event=send | msg_id=12 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:15.856 | event=receive | msg_id=12 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:15.856 | event=success | msg_id=12 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.303
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:16.360 | event=send | msg_id=13 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:16.361 | event=receive | msg_id=13 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:16.361 | event=success | msg_id=13 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.833
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:16.861 | event=send | msg_id=14 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:16.862 | event=receive | msg_id=14 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:16.862 | event=success | msg_id=14 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.748
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:17.366 | event=send | msg_id=15 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:17.368 | event=receive | msg_id=15 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:17.368 | event=success | msg_id=15 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.653
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:17.869 | event=send | msg_id=16 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:17.870 | event=receive | msg_id=16 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:17.870 | event=success | msg_id=16 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.777
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:18.370 | event=send | msg_id=17 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:18.371 | event=receive | msg_id=17 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:18.371 | event=success | msg_id=17 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.832
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:18.875 | event=send | msg_id=18 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:18.876 | event=receive | msg_id=18 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:18.876 | event=success | msg_id=18 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.882
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:19.380 | event=send | msg_id=19 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:19.381 | event=receive | msg_id=19 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:19.381 | event=success | msg_id=19 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.039
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:19.882 | event=send | msg_id=20 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:19.883 | event=receive | msg_id=20 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=loss_0_delay_0_seed_43 | device=Host1 | timestamp=2026-12-06T18:34:19.883 | event=success | msg_id=20 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.129
+
+--- Experiment Summary ---
+Run ID: loss_0_delay_0_seed_43
+Total probes: 20
+Successful probes: 20
+Timeouts: 0
+Success rate: 100.00%
+Average RTT: 1.189 ms
+Minimum RTT: 0.632 ms
+Maximum RTT: 2.292 ms
