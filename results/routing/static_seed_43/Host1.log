@@ -1,0 +1,56 @@
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:16.646 | event=send | msg_id=1 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:16.646 | event=receive | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:16.646 | event=success | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.920
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:17.151 | event=send | msg_id=2 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:17.154 | event=receive | msg_id=2 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:17.154 | event=success | msg_id=2 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=3.552
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:17.655 | event=send | msg_id=3 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:17.656 | event=receive | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:17.656 | event=success | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.878
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:18.161 | event=send | msg_id=4 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:18.165 | event=receive | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:18.165 | event=success | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=4.228
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:18.663 | event=send | msg_id=5 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:18.663 | event=receive | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:18.663 | event=success | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.930
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:19.168 | event=send | msg_id=6 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:19.171 | event=receive | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:19.171 | event=success | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=3.248
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:19.673 | event=send | msg_id=7 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:20.674 | event=timeout | details=probe 7 did not receive a matching reply within 1.0 seconds
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:20.674 | event=send | msg_id=8 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:21.675 | event=timeout | details=probe 8 did not receive a matching reply within 1.0 seconds
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:21.675 | event=send | msg_id=9 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:22.676 | event=timeout | details=probe 9 did not receive a matching reply within 1.0 seconds
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:22.676 | event=send | msg_id=10 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:23.677 | event=timeout | details=probe 10 did not receive a matching reply within 1.0 seconds
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:23.677 | event=send | msg_id=11 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:24.679 | event=timeout | details=probe 11 did not receive a matching reply within 1.0 seconds
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:24.679 | event=send | msg_id=12 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:25.680 | event=timeout | details=probe 12 did not receive a matching reply within 1.0 seconds
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:25.680 | event=send | msg_id=13 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:26.681 | event=timeout | details=probe 13 did not receive a matching reply within 1.0 seconds
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:26.681 | event=send | msg_id=14 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:27.682 | event=timeout | details=probe 14 did not receive a matching reply within 1.0 seconds
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:27.682 | event=send | msg_id=15 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:28.683 | event=timeout | details=probe 15 did not receive a matching reply within 1.0 seconds
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:28.683 | event=send | msg_id=16 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:29.684 | event=timeout | details=probe 16 did not receive a matching reply within 1.0 seconds
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:29.684 | event=send | msg_id=17 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:30.686 | event=timeout | details=probe 17 did not receive a matching reply within 1.0 seconds
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:30.686 | event=send | msg_id=18 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:31.687 | event=timeout | details=probe 18 did not receive a matching reply within 1.0 seconds
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:31.687 | event=send | msg_id=19 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:32.688 | event=timeout | details=probe 19 did not receive a matching reply within 1.0 seconds
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:32.688 | event=send | msg_id=20 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=static_seed_43 | device=Host1 | timestamp=2026-12-06T18:41:33.689 | event=timeout | details=probe 20 did not receive a matching reply within 1.0 seconds
+
+--- Experiment Summary ---
+Run ID: static_seed_43
+Total probes: 20
+Successful probes: 6
+Timeouts: 14
+Success rate: 30.00%
+Average RTT: 2.293 ms
+Minimum RTT: 0.878 ms
+Maximum RTT: 4.228 ms

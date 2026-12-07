@@ -1,0 +1,62 @@
+Host2: waiting for a request
+Host2: still waiting for a request
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:03.539 | event=receive | msg_id=1 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:03.539 | event=send | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:04.040 | event=receive | msg_id=2 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:04.040 | event=send | msg_id=2 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:04.547 | event=receive | msg_id=3 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:04.548 | event=send | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:05.051 | event=receive | msg_id=4 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:05.051 | event=send | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:05.557 | event=receive | msg_id=5 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:05.558 | event=send | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:06.057 | event=receive | msg_id=6 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:06.057 | event=send | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:06.563 | event=receive | msg_id=7 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:06.563 | event=send | msg_id=7 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:07.067 | event=receive | msg_id=8 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:07.067 | event=send | msg_id=8 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:07.573 | event=receive | msg_id=9 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:07.574 | event=send | msg_id=9 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:08.072 | event=receive | msg_id=10 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:08.072 | event=send | msg_id=10 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:08.576 | event=receive | msg_id=11 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:08.576 | event=send | msg_id=11 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:09.081 | event=receive | msg_id=12 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:09.081 | event=send | msg_id=12 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:09.587 | event=receive | msg_id=13 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:09.587 | event=send | msg_id=13 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:10.087 | event=receive | msg_id=14 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:10.088 | event=send | msg_id=14 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:10.592 | event=receive | msg_id=15 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:10.592 | event=send | msg_id=15 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:11.095 | event=receive | msg_id=16 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:11.095 | event=send | msg_id=16 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:11.601 | event=receive | msg_id=17 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:11.602 | event=send | msg_id=17 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:12.104 | event=receive | msg_id=18 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:12.104 | event=send | msg_id=18 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:12.606 | event=receive | msg_id=19 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:12.607 | event=send | msg_id=19 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:13.107 | event=receive | msg_id=20 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=adaptive_seed_43 | device=Host2 | timestamp=2026-12-06T18:42:13.107 | event=send | msg_id=20 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD

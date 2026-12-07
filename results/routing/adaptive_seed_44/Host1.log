@@ -1,0 +1,70 @@
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:14.163 | event=send | msg_id=1 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:14.164 | event=receive | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:14.164 | event=success | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.007
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:14.668 | event=send | msg_id=2 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:14.672 | event=receive | msg_id=2 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:14.672 | event=success | msg_id=2 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=3.874
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:15.173 | event=send | msg_id=3 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:15.175 | event=receive | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:15.175 | event=success | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.354
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:15.679 | event=send | msg_id=4 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:15.682 | event=receive | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:15.682 | event=success | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=3.820
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:16.182 | event=send | msg_id=5 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:16.183 | event=receive | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:16.184 | event=success | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.238
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:16.687 | event=send | msg_id=6 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:16.688 | event=receive | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:16.688 | event=success | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.857
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:17.192 | event=send | msg_id=7 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:17.193 | event=receive | msg_id=7 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:17.193 | event=success | msg_id=7 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.010
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:17.698 | event=send | msg_id=8 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:17.700 | event=receive | msg_id=8 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:17.700 | event=success | msg_id=8 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=2.661
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:18.203 | event=send | msg_id=9 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:18.204 | event=receive | msg_id=9 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:18.204 | event=success | msg_id=9 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.450
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:18.708 | event=send | msg_id=10 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:18.712 | event=receive | msg_id=10 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:18.712 | event=success | msg_id=10 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=3.969
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:19.213 | event=send | msg_id=11 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:19.214 | event=receive | msg_id=11 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:19.214 | event=success | msg_id=11 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.896
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:19.718 | event=send | msg_id=12 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:19.721 | event=receive | msg_id=12 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:19.721 | event=success | msg_id=12 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=3.265
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:20.222 | event=send | msg_id=13 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:20.224 | event=receive | msg_id=13 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:20.224 | event=success | msg_id=13 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.889
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:20.724 | event=send | msg_id=14 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:20.727 | event=receive | msg_id=14 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:20.727 | event=success | msg_id=14 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=3.074
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:21.225 | event=send | msg_id=15 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:21.226 | event=receive | msg_id=15 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:21.226 | event=success | msg_id=15 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.102
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:21.726 | event=send | msg_id=16 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:21.727 | event=receive | msg_id=16 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:21.727 | event=success | msg_id=16 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=0.757
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:22.231 | event=send | msg_id=17 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:22.236 | event=receive | msg_id=17 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:22.236 | event=success | msg_id=17 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=4.991
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:22.733 | event=send | msg_id=18 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:22.735 | event=receive | msg_id=18 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:22.735 | event=success | msg_id=18 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=2.546
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:23.236 | event=send | msg_id=19 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:23.237 | event=receive | msg_id=19 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:23.237 | event=success | msg_id=19 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=1.278
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:23.741 | event=send | msg_id=20 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=sent request to RouterA
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:23.743 | event=receive | msg_id=20 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_44 | device=Host1 | timestamp=2026-12-06T18:42:23.743 | event=success | msg_id=20 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | details=rtt_ms=2.657
+
+--- Experiment Summary ---
+Run ID: adaptive_seed_44
+Total probes: 20
+Successful probes: 20
+Timeouts: 0
+Success rate: 100.00%
+Average RTT: 2.185 ms
+Minimum RTT: 0.757 ms
+Maximum RTT: 4.991 ms

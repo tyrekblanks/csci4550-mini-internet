@@ -1,0 +1,30 @@
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:02 | event=routing_initialized | details=adaptive_routing=True, routes={'RouterA': 'RouterA', 'RouterC': 'RouterA', 'RouterD': 'RouterD'}
+RouterB listening on port 5004
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:03 | event=receive | msg_id=1 | msg_type=1 | src=1 | dst=2 | hop_limit=15 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:03 | event=forward | msg_id=1 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | next_hop=RouterD | details=packet forwarded
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:03 | event=receive | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | details=received from UDP endpoint ('127.0.0.1', 5006)
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:03 | event=forward | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=14 | next_hop=RouterA | details=packet forwarded
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:04 | event=receive | msg_id=2 | msg_type=1 | src=1 | dst=2 | hop_limit=15 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:04 | event=forward | msg_id=2 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | next_hop=RouterD | details=packet forwarded
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:04 | event=receive | msg_id=2 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | details=received from UDP endpoint ('127.0.0.1', 5006)
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:04 | event=forward | msg_id=2 | msg_type=2 | src=2 | dst=1 | hop_limit=14 | next_hop=RouterA | details=packet forwarded
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:04 | event=receive | msg_id=3 | msg_type=1 | src=1 | dst=2 | hop_limit=15 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:04 | event=forward | msg_id=3 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | next_hop=RouterD | details=packet forwarded
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:04 | event=receive | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | details=received from UDP endpoint ('127.0.0.1', 5006)
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:04 | event=forward | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=14 | next_hop=RouterA | details=packet forwarded
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:05 | event=receive | msg_id=4 | msg_type=1 | src=1 | dst=2 | hop_limit=15 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:05 | event=forward | msg_id=4 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | next_hop=RouterD | details=packet forwarded
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:05 | event=receive | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | details=received from UDP endpoint ('127.0.0.1', 5006)
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:05 | event=forward | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=14 | next_hop=RouterA | details=packet forwarded
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:05 | event=receive | msg_id=5 | msg_type=1 | src=1 | dst=2 | hop_limit=15 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:05 | event=forward | msg_id=5 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | next_hop=RouterD | details=packet forwarded
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:05 | event=receive | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | details=received from UDP endpoint ('127.0.0.1', 5006)
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:05 | event=forward | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=14 | next_hop=RouterA | details=packet forwarded
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:06 | event=receive | msg_id=6 | msg_type=1 | src=1 | dst=2 | hop_limit=15 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:06 | event=forward | msg_id=6 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | next_hop=RouterD | details=packet forwarded
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:06 | event=receive | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | details=received from UDP endpoint ('127.0.0.1', 5006)
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:06 | event=forward | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=14 | next_hop=RouterA | details=packet forwarded
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:06 | event=receive | msg_id=7 | msg_type=1 | src=1 | dst=2 | hop_limit=15 | details=received from UDP endpoint ('127.0.0.1', 5003)
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:06 | event=forward | msg_id=7 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | next_hop=RouterD | details=packet forwarded
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:06 | event=link_state_change | details=Updated failed links: [{'from': 'RouterA', 'to': 'RouterB'}]
+run_id=adaptive_seed_43 | device=RouterB | timestamp=2026-12-06T18:42:06 | event=routing_recomputed | details=old_routes={'RouterA': 'RouterA', 'RouterC': 'RouterA', 'RouterD': 'RouterD'}, new_routes={'RouterA': 'RouterD', 'RouterC': 'RouterD', 'RouterD': 'RouterD'}

@@ -1,0 +1,55 @@
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:15 | event=routing_initialized | details=adaptive_routing=False, routes={'RouterB': 'RouterB', 'RouterC': 'RouterC', 'RouterD': 'RouterB'}
+RouterA listening on port 5003
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:16 | event=receive | msg_id=1 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:16 | event=forward | msg_id=1 | msg_type=1 | src=1 | dst=2 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:16 | event=receive | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:16 | event=forward | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | next_hop=Host1 | details=packet forwarded
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:17 | event=receive | msg_id=2 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:17 | event=forward | msg_id=2 | msg_type=1 | src=1 | dst=2 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:17 | event=receive | msg_id=2 | msg_type=2 | src=2 | dst=1 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:17 | event=forward | msg_id=2 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | next_hop=Host1 | details=packet forwarded
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:17 | event=receive | msg_id=3 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:17 | event=forward | msg_id=3 | msg_type=1 | src=1 | dst=2 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:17 | event=receive | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:17 | event=forward | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | next_hop=Host1 | details=packet forwarded
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:18 | event=receive | msg_id=4 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:18 | event=forward | msg_id=4 | msg_type=1 | src=1 | dst=2 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:18 | event=receive | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:18 | event=forward | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | next_hop=Host1 | details=packet forwarded
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:18 | event=receive | msg_id=5 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:18 | event=forward | msg_id=5 | msg_type=1 | src=1 | dst=2 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:18 | event=receive | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:18 | event=forward | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | next_hop=Host1 | details=packet forwarded
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:19 | event=receive | msg_id=6 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:19 | event=forward | msg_id=6 | msg_type=1 | src=1 | dst=2 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:19 | event=receive | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:19 | event=forward | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=13 | next_hop=Host1 | details=packet forwarded
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:19 | event=link_state_change | details=Updated failed links: [{'from': 'RouterA', 'to': 'RouterB'}]
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:19 | event=receive | msg_id=7 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:19 | event=drop | msg_id=7 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:20 | event=receive | msg_id=8 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:20 | event=drop | msg_id=8 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:21 | event=receive | msg_id=9 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:21 | event=drop | msg_id=9 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:22 | event=receive | msg_id=10 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:22 | event=drop | msg_id=10 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:23 | event=receive | msg_id=11 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:23 | event=drop | msg_id=11 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:24 | event=receive | msg_id=12 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:24 | event=drop | msg_id=12 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:25 | event=receive | msg_id=13 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:25 | event=drop | msg_id=13 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:26 | event=receive | msg_id=14 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:26 | event=drop | msg_id=14 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:27 | event=receive | msg_id=15 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:27 | event=drop | msg_id=15 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:28 | event=receive | msg_id=16 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:28 | event=drop | msg_id=16 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:29 | event=receive | msg_id=17 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:29 | event=drop | msg_id=17 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:30 | event=receive | msg_id=18 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:30 | event=drop | msg_id=18 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:31 | event=receive | msg_id=19 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:31 | event=drop | msg_id=19 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:32 | event=receive | msg_id=20 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5001)
+run_id=static_seed_43 | device=RouterA | timestamp=2026-12-06T18:41:32 | event=drop | msg_id=20 | msg_type=1 | src=1 | dst=2 | hop_limit=16 | next_hop=RouterB | details=link failure: RouterA<-> RouterB

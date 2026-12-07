@@ -1,0 +1,34 @@
+Host2: waiting for a request
+Host2: still waiting for a request
+run_id=static_seed_44 | device=Host2 | timestamp=2026-12-06T18:41:34.761 | event=receive | msg_id=1 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=static_seed_44 | device=Host2 | timestamp=2026-12-06T18:41:34.762 | event=send | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=static_seed_44 | device=Host2 | timestamp=2026-12-06T18:41:35.269 | event=receive | msg_id=2 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=static_seed_44 | device=Host2 | timestamp=2026-12-06T18:41:35.269 | event=send | msg_id=2 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=static_seed_44 | device=Host2 | timestamp=2026-12-06T18:41:35.772 | event=receive | msg_id=3 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=static_seed_44 | device=Host2 | timestamp=2026-12-06T18:41:35.772 | event=send | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=static_seed_44 | device=Host2 | timestamp=2026-12-06T18:41:36.279 | event=receive | msg_id=4 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=static_seed_44 | device=Host2 | timestamp=2026-12-06T18:41:36.279 | event=send | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=static_seed_44 | device=Host2 | timestamp=2026-12-06T18:41:36.781 | event=receive | msg_id=5 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=static_seed_44 | device=Host2 | timestamp=2026-12-06T18:41:36.781 | event=send | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=static_seed_44 | device=Host2 | timestamp=2026-12-06T18:41:37.288 | event=receive | msg_id=6 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=static_seed_44 | device=Host2 | timestamp=2026-12-06T18:41:37.288 | event=send | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+Host2: still waiting for a request
+Host2: still waiting for a request
+Host2: still waiting for a request
+Host2: still waiting for a request
+Host2: still waiting for a request
+Host2: still waiting for a request
+Host2: still waiting for a request
+Host2: still waiting for a request
+Host2: still waiting for a request
+Host2: still waiting for a request
+Host2: still waiting for a request
+Host2: still waiting for a request
+Host2: still waiting for a request
+Host2: still waiting for a request
