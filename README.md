@@ -87,6 +87,8 @@ During packet creation, header field ranges and types are checked. During packet
 
 Each device runs as its own process. Open a separate terminal window for each device and run the following commands from the project directory.
 
+**Configuration Compatibility:** The current implementation uses topology-based route computation. Use `config.json`, `config_static_test.json`, or `config_adaptive_test.json` for the final implementation. The original `config_upper.json`, `config_lower.json`, and `config_loop.json` files are retained as historical Phase 1 configurations and are not directly compatible with the current router implementation.
+
 ### Routers
 
 ```bash
