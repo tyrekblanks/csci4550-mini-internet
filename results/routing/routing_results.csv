@@ -1,0 +1,7 @@
+run_id,routing_mode,seed,total_probes,successful_probes,timeouts,success_rate,average_rtt_ms,recovery_time_ms
+static_seed_42,static,42,20,6,14,30.0,1.4683333333333333,
+static_seed_43,static,43,20,6,14,30.0,2.292666666666667,
+static_seed_44,static,44,20,6,14,30.0,2.2198333333333333,
+adaptive_seed_42,adaptive,42,20,20,0,100.0,1.97795,544.019
+adaptive_seed_43,adaptive,43,20,20,0,100.0,1.8501,548.2660000000001
+adaptive_seed_44,adaptive,44,20,20,0,100.0,2.18475,48.913

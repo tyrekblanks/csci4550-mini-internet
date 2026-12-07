@@ -1,0 +1,2 @@
+run_id=loss_0_delay_100_seed_42 | device=RouterC | timestamp=2026-12-06T18:34:30 | event=routing_initialized | details=adaptive_routing=False, routes={'RouterA': 'RouterA', 'RouterB': 'RouterA', 'RouterD': 'RouterD'}
+RouterC listening on port 5005

@@ -1,0 +1,58 @@
+Host2: waiting for a request
+Host2: still waiting for a request
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:28.537 | event=receive | msg_id=1 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:28.537 | event=send | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:29.042 | event=receive | msg_id=2 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:29.042 | event=send | msg_id=2 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:29.547 | event=receive | msg_id=3 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:29.547 | event=send | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:30.050 | event=receive | msg_id=4 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:30.050 | event=send | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:30.551 | event=receive | msg_id=5 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:30.551 | event=send | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+Host2: still waiting for a request
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:32.058 | event=receive | msg_id=7 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:32.058 | event=send | msg_id=7 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+Host2: still waiting for a request
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:33.562 | event=receive | msg_id=9 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:33.562 | event=send | msg_id=9 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:34.069 | event=receive | msg_id=10 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:34.069 | event=send | msg_id=10 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:34.572 | event=receive | msg_id=11 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:34.572 | event=send | msg_id=11 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:35.076 | event=receive | msg_id=12 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:35.077 | event=send | msg_id=12 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:35.580 | event=receive | msg_id=13 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:35.581 | event=send | msg_id=13 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:36.083 | event=receive | msg_id=14 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:36.083 | event=send | msg_id=14 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:36.586 | event=receive | msg_id=15 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:36.586 | event=send | msg_id=15 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:37.092 | event=receive | msg_id=16 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:37.092 | event=send | msg_id=16 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:37.597 | event=receive | msg_id=17 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:37.597 | event=send | msg_id=17 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:38.101 | event=receive | msg_id=18 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:38.101 | event=send | msg_id=18 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:38.602 | event=receive | msg_id=19 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:38.602 | event=send | msg_id=19 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:39.105 | event=receive | msg_id=20 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | details=received from UDP endpoint ('127.0.0.1', 5006)
+Host2 received: hello router
+run_id=loss_5_delay_0_seed_44 | device=Host2 | timestamp=2026-12-06T18:35:39.105 | event=send | msg_id=20 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=sent response to RouterD

@@ -1,0 +1,16 @@
+
+--- Equal-cost paths ---
+Expected cost: 2
+Actual cost: 2
+Expected next hop: RouterB
+Actual next hop: RouterB
+Result: PASS
+
+--- Lower-cost alternate path ---
+Expected cost: 2
+Actual cost: 2
+Expected next hop: RouterC
+Actual next hop: RouterC
+Result: PASS
+
+All routing verification tests passed.

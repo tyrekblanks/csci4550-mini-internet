@@ -87,6 +87,8 @@ During packet creation, header field ranges and types are checked. During packet
 
 Each device runs as its own process. Open a separate terminal window for each device and run the following commands from the project directory.
 
+**Configuration Compatibility:** The current implementation uses topology-based route computation. Use `config.json`, `config_static_test.json`, or `config_adaptive_test.json` for the final implementation. The original `config_upper.json`, `config_lower.json`, and `config_loop.json` files are retained as historical Phase 1 configurations and are not directly compatible with the current router implementation.
+
 ### Routers
 
 ```bash
@@ -507,9 +509,215 @@ destination as unreachable.
 
 Restoring the failed links allowed the adaptive routers to recompute their original forwarding tables without restarting.
 
-These results demonstrate functional correctness. Repeated quantitative experiments and recovery-time measurements will be conducted during the experimental evaluation.
+These results demonstrate functional correctness. Additional quantitative experiments and recovery-time measurements are documented in the Experimental Evaluation section below.
 
 #### Test Evidence
 
 Logs for these tests are available in:
 `test-evidence/4.1f-route-recomputation/`
+
+## Experimental Evaluation (Section 6.2)
+
+### Core Baseline Experiments (6.2a)
+
+The baseline experiments evaluate the effects of configurable packet loss and added delivery delay on probe success rate and round-trip time (RTT).
+
+The `baseline_experiment.py` script automatically generates configurations, starts the routers and receiving host, executes probes, collects measurements, and terminates the network processes.
+
+#### Reproducing the Experiments
+
+Run the following command from the project root directory:
+
+```bash
+python3 baseline_experiment.py
+```
+
+Ensure that no other Mini-Internet processes are running before executing the script.
+
+#### Experimental Settings
+
+| Parameter | Value |
+|---|---|
+| Routing mode | Static |
+| Path | Host1 → RouterA → RouterB → RouterD → Host2 |
+| Condition injection | RouterA → RouterB |
+| Packet loss | 0%, 5% |
+| Added delay | 0 ms, 100 ms |
+| Probes per run | 20 |
+| Repetitions per condition | 3 |
+| Random seeds | 42, 43, 44 |
+| Minimum probe interval | 0.5 seconds |
+| Response timeout | 1 second |
+| Payload | `hello router` |
+
+A total of 12 runs and 240 probes were completed. RTT was measured using a monotonic clock at the sending host. A probe was considered successful only when the received response matched its expected source, destination, message type, identifier, and payload.
+
+#### Baseline Results
+
+| Loss | Delay | Successful Probes | Mean Success Rate | Mean RTT (ms) | RTT Range Across Runs (ms) | Timeouts |
+|---|---|---|---|---|---|---|
+| 0% | 0 ms | 60/60 | 100% | 1.571 | 1.189–2.254 | 0 |
+| 0% | 100 ms | 60/60 | 100% | 104.678 | 104.343–104.997 | 0 |
+| 5% | 0 ms | 52/60 | 86.67% | 2.187 | 1.569–2.681 | 8 |
+| 5% | 100 ms | 52/60 | 86.67% | 104.964 | 104.443–105.337 | 8 |
+
+Mean RTT is calculated from the three run-level average RTT measurements. The RTT range represents the minimum and maximum run-level averages.
+
+The success rate remained at 100% across all runs without injected loss. Under 5% configured packet loss, the success rate ranged from 80% to 90%, with two to four timeouts per run.
+
+#### Analysis
+
+Adding 100 ms of delivery delay increased the mean RTT by approximately 103 ms. The additional difference is attributable to processing and scheduling overhead.
+
+Injected packet loss reduced probe success rates. RouterA's logs recorded 16 injected packet drops across the loss-enabled experiments, consistent with the 16 observed timeouts.
+
+The observed probe failure rate exceeded the configured loss probability in this sample. The limited sample size and reuse of random seeds should be considered when interpreting these results.
+
+The common network uses best-effort delivery, so unsuccessful probes are not retransmitted.
+
+#### Experimental Evidence
+
+Configurations, raw logs, and numerical results are available in:
+
+- `results/baseline/`
+- `results/baseline/baseline_results.csv`
+
+### Routing Comparison Experiments (6.2b)
+
+The routing comparison evaluates static forwarding and automatic route adaptation under an identical router-to-router link failure.
+
+#### Reproducing the Experiments
+
+```bash
+python3 routing_experiment.py
+```
+
+#### Experimental Settings
+
+| Parameter | Value |
+|---|---|
+| Routing modes | Static and adaptive |
+| Probes per run | 20 |
+| Repetitions per mode | 3 |
+| Random seeds | 42, 43, 44 |
+| Minimum probe interval | 0.5 seconds |
+| Response timeout | 1 second |
+| Random packet loss | Disabled |
+| Added delivery delay | Disabled |
+| Failed link | RouterA–RouterB |
+| Failure injection | 3 seconds after sender process launch |
+
+The script updates the shared `link_failures.json` file during each run. Adaptive routers detect the change and recompute their forwarding tables, while static routers retain their initial forwarding decisions.
+
+#### Routing Comparison Results
+
+| Routing Mode | Seed | Successful Probes | Timeouts | Success Rate | Recovery Time (ms) |
+|---|---|---|---|---|---|
+| Static | 42 | 6/20 | 14 | 30% | N/A |
+| Static | 43 | 6/20 | 14 | 30% | N/A |
+| Static | 44 | 6/20 | 14 | 30% | N/A |
+| Adaptive | 42 | 20/20 | 0 | 100% | 544.019 |
+| Adaptive | 43 | 20/20 | 0 | 100% | 548.266 |
+| Adaptive | 44 | 20/20 | 0 | 100% | 48.913 |
+
+#### Analysis
+
+Static routing achieved a 30% success rate across all three runs. Communication failed after the original link became unavailable.
+
+Adaptive routing achieved a 100% success rate across all three runs by selecting the alternate path through RouterC. No probe timeouts occurred in the adaptive runs.
+
+The mean observed adaptive recovery time was 380.399 ms, with a range of 48.913–548.266 ms.
+
+Recovery time is defined as the elapsed time between failure injection and the first successful response associated with a probe forwarded through the alternate path. This measurement includes probe timing, failure notification, routing recomputation, and packet delivery rather than only the execution time of Dijkstra's algorithm.
+
+#### Experimental Evidence
+
+- `results/routing/`
+- `results/routing/routing_results.csv`
+
+### Dijkstra Cost Verification
+
+The `test_routing.py` script verifies calculated shortest-path costs and next-hop selections against hand calculations.
+
+```bash
+python3 test_routing.py
+```
+
+| Configuration | Upper Path Cost | Lower Path Cost | Expected Next Hop | Actual Next Hop | Result |
+|---|---|---|---|---|---|
+| Equal-cost paths | 2 | 2 | RouterB | RouterB | PASS |
+| Increased A-B cost | 6 | 2 | RouterC | RouterC | PASS |
+
+Both configurations produced the expected shortest-path cost of 2.
+
+Supporting evidence is available in `test-evidence/routing_cost_verification.txt`.
+
+## Wireshark Evidence (Section 6.3)
+
+A representative adaptive routing exchange was captured using Wireshark on the macOS loopback interface (`lo0`).
+
+### Capture Filter
+
+```
+udp and portrange 5001-5006
+```
+
+### UDP Endpoint Mapping
+
+| Device | UDP Port |
+|---|---|
+| Host1 | 5001 |
+| Host2 | 5002 |
+| RouterA | 5003 |
+| RouterB | 5004 |
+| RouterC | 5005 |
+| RouterD | 5006 |
+
+All processes communicate using the loopback IP address `127.0.0.1`. Actual UDP ports identify the individual processes, while virtual addresses within the custom packet header identify the original source and destination.
+
+### Packet Analysis
+
+The first captured request travels from UDP port 5001 to port 5003, representing transmission from Host1 to RouterA.
+
+The custom packet header contains:
+
+| Field | Value |
+|---|---|
+| Virtual source | 1 |
+| Virtual destination | 2 |
+| Hop limit | 16 |
+| Message type | 1 (Request) |
+| Message identifier | 1 |
+| Payload length | 12 bytes |
+| Payload | `hello router` |
+
+The virtual destination remains Host2 even though the immediate UDP destination is RouterA.
+
+Wireshark initially interpreted some custom packets as CLASSICSTUN traffic. Disabling the `classicstun_udp` heuristic allowed the packets to be viewed as UDP datagrams containing custom application data.
+
+### Route Adaptation Evidence
+
+The following display filter isolates RouterA's forwarding decisions:
+
+```
+udp.srcport == 5003 && (udp.dstport == 5004 || udp.dstport == 5005)
+```
+
+The capture contained 160 packets with zero reported capture drops.
+
+The filtered capture showed six probes forwarded through RouterB before the failure and fourteen probes forwarded through RouterC afterward.
+
+| Event | Elapsed Capture Time |
+|---|---|
+| Last transmission from RouterA to RouterB | 2.524972 s |
+| First transmission from RouterA to RouterC | 3.026841 s |
+
+This demonstrates that the adaptive forwarding mechanism changes the actual UDP next hop following a link failure.
+
+### Supporting Files
+
+- `test-evidence/adaptive_routing_capture.pcapng`
+- `test-evidence/adaptive_route_change.png`
+- `test-evidence/wireshark-logs/`
+
+The Wireshark capture was collected during a separate adaptive routing run. Its corresponding logs are preserved separately from the original quantitative comparison results.

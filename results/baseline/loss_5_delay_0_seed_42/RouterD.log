@@ -1,0 +1,66 @@
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:02 | event=routing_initialized | details=adaptive_routing=False, routes={'RouterA': 'RouterB', 'RouterB': 'RouterB', 'RouterC': 'RouterC'}
+RouterD listening on port 5006
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:03 | event=receive | msg_id=1 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:03 | event=forward | msg_id=1 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:03 | event=receive | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:03 | event=forward | msg_id=1 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:05 | event=receive | msg_id=3 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:05 | event=forward | msg_id=3 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:05 | event=receive | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:05 | event=forward | msg_id=3 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:05 | event=receive | msg_id=4 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:05 | event=forward | msg_id=4 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:05 | event=receive | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:05 | event=forward | msg_id=4 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:06 | event=receive | msg_id=5 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:06 | event=forward | msg_id=5 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:06 | event=receive | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:06 | event=forward | msg_id=5 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:06 | event=receive | msg_id=6 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:06 | event=forward | msg_id=6 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:06 | event=receive | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:06 | event=forward | msg_id=6 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:07 | event=receive | msg_id=7 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:07 | event=forward | msg_id=7 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:07 | event=receive | msg_id=7 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:07 | event=forward | msg_id=7 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:07 | event=receive | msg_id=8 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:07 | event=forward | msg_id=8 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:07 | event=receive | msg_id=8 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:07 | event=forward | msg_id=8 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:08 | event=receive | msg_id=9 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:08 | event=forward | msg_id=9 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:08 | event=receive | msg_id=9 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:08 | event=forward | msg_id=9 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:09 | event=receive | msg_id=11 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:09 | event=forward | msg_id=11 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:09 | event=receive | msg_id=11 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:09 | event=forward | msg_id=11 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:10 | event=receive | msg_id=12 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:10 | event=forward | msg_id=12 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:10 | event=receive | msg_id=12 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:10 | event=forward | msg_id=12 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:11 | event=receive | msg_id=14 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:11 | event=forward | msg_id=14 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:11 | event=receive | msg_id=14 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:11 | event=forward | msg_id=14 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:12 | event=receive | msg_id=15 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:12 | event=forward | msg_id=15 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:12 | event=receive | msg_id=15 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:12 | event=forward | msg_id=15 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:12 | event=receive | msg_id=16 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:12 | event=forward | msg_id=16 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:12 | event=receive | msg_id=16 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:12 | event=forward | msg_id=16 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:13 | event=receive | msg_id=17 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:13 | event=forward | msg_id=17 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:13 | event=receive | msg_id=17 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:13 | event=forward | msg_id=17 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:13 | event=receive | msg_id=18 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:13 | event=forward | msg_id=18 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:13 | event=receive | msg_id=18 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:13 | event=forward | msg_id=18 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:14 | event=receive | msg_id=19 | msg_type=1 | src=1 | dst=2 | hop_limit=14 | details=received from UDP endpoint ('127.0.0.1', 5004)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:14 | event=forward | msg_id=19 | msg_type=1 | src=1 | dst=2 | hop_limit=13 | next_hop=Host2 | details=packet forwarded
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:14 | event=receive | msg_id=19 | msg_type=2 | src=2 | dst=1 | hop_limit=16 | details=received from UDP endpoint ('127.0.0.1', 5002)
+run_id=loss_5_delay_0_seed_42 | device=RouterD | timestamp=2026-12-06T18:35:14 | event=forward | msg_id=19 | msg_type=2 | src=2 | dst=1 | hop_limit=15 | next_hop=RouterB | details=packet forwarded
